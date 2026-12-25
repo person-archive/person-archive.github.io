@@ -23,12 +23,15 @@
 </head>
 <body class="bg-gray-50 text-gray-900 min-h-screen font-sans">
 
-<!-- 検索（人物検索の結果から開いたときは検索結果）・資料一覧へのリンクはスクロールしても画面上端に残す -->
+<!-- サイト名（トップページへ）。その下の帯（検索（人物検索の結果から開いたときは検索結果）・資料一覧へのリンク）はスクロールしても画面上端に残す。
+帯の右は表示の切り替え。「新字体で表示」は ../jitai.js（司法省日誌・法律新聞と共通）が ../kanji.json で本文の文字を置き換える。
+「検索語を強調」は、検索の結果から開いて強調した語があるときだけ出す（下のスクリプト） -->
 <p class="site-title max-w-3xl mx-auto px-4 mt-8 mb-4 text-2xl font-bold text-gray-900 tracking-wide"><a href="../index.html">近世近代人名アーカイブス</a></p>
 <div class="sticky top-0 z-40 bg-gray-50">
   <nav class="nav-bar max-w-3xl mx-auto px-4 py-2" style="margin-bottom: 0">
     <a id="back-link" href="../index.html">← 検索</a>
     <a href="../index.html#browse">資料一覧</a>
+    <div class="toolbar" role="toolbar" aria-label="表示の設定"><button type="button" class="tool" data-action="normalize" data-root=".doc-body" data-table="../kanji.json?v=da78e22c" aria-pressed="false">新字体で表示</button><button type="button" class="tool" data-action="highlight" aria-pressed="true" hidden="">検索語を強調</button></div>
   </nav>
 </div>
 
@@ -45,7 +48,7 @@
   </div>
 
   <div class="doc-body">
-    <section class="person-group" id="group-1"><div class="person-card" id="fuken_3691223-0001" data-frame="12"><div class="record-id"><span>ID: fuken_3691223-0001</span><a class="source" href="https://www.digital.archives.go.jp/img/3691223#12" target="_blank" rel="noopener">原本 コマ12 →</a></div><div class="index-lines"><div class="field-line role-line">知事</div><div class="field-line name-line">森川俊方</div></div></div><div class="person-card" id="fuken_3691223-0002" data-frame="12"><div class="record-id"><span>ID: fuken_3691223-0002</span><a class="source" href="https://www.digital.archives.go.jp/img/3691223#12" target="_blank" rel="noopener">原本 コマ12 →</a></div><div class="index-lines"><div class="field-line role-line">大参事</div><div class="field-line name-line">氏家広精</div></div></div><div class="person-card" id="fuken_3691223-0003" data-frame="12"><div class="record-id"><span>ID: fuken_3691223-0003</span><a class="source" href="https://www.digital.archives.go.jp/img/3691223#12" target="_blank" rel="noopener">原本 コマ12 →</a></div><div class="index-lines"><div class="field-line role-line">権大参事</div><div class="field-line name-line">市原正義</div></div><div class="xref"><span class="xref-caption">同一人物（名寄せ）:</span><ul class="xref-list"><li><a href="3691601.html#fuken_3691601-0070" class="xref-link">印旛県歴史（明治4‐6年）：fuken_3691601-0070</a></li><li><a href="3691601.html#fuken_3691601-0082" class="xref-link">印旛県歴史（明治4‐6年）：fuken_3691601-0082</a></li><li><a href="3691601.html#fuken_3691601-0112" class="xref-link">印旛県歴史（明治4‐6年）：fuken_3691601-0112</a></li></ul></div></div><div class="person-card" id="fuken_3691223-0004" data-frame="12"><div class="record-id"><span>ID: fuken_3691223-0004</span><a class="source" href="https://www.digital.archives.go.jp/img/3691223#12" target="_blank" rel="noopener">原本 コマ12 →</a></div><div class="index-lines"><div class="field-line role-line">仝</div><div class="field-line name-line">大橋喜直</div></div><div class="xref"><span class="xref-caption">同一人物（名寄せ）:</span><ul class="xref-list"><li><a href="3691601.html#fuken_3691601-0117" class="xref-link">印旛県歴史（明治4‐6年）：fuken_3691601-0117</a></li></ul></div></div><div class="person-card" id="fuken_3691223-0005" data-frame="12"><div class="record-id"><span>ID: fuken_3691223-0005</span><a class="source" href="https://www.digital.archives.go.jp/img/3691223#12" target="_blank" rel="noopener">原本 コマ12 →</a></div><div class="index-lines"><div class="field-line role-line">少参事</div><div class="field-line name-line">桑名常之</div></div></div><div class="person-card" id="fuken_3691223-0006" data-frame="12"><div class="record-id"><span>ID: fuken_3691223-0006</span><a class="source" href="https://www.digital.archives.go.jp/img/3691223#12" target="_blank" rel="noopener">原本 コマ12 →</a></div><div class="index-lines"><div class="field-line role-line">仝</div><div class="field-line name-line">青木敷礼</div></div></div></section>
+    <section class="person-group" id="group-1"><div class="person-card" id="fuken_3691223-0001" data-frame="12"><div class="record-id"><span>ID: <a class="id-link" href="#fuken_3691223-0001" title="この人物へのリンク">fuken_3691223-0001</a></span><a class="source" href="https://www.digital.archives.go.jp/img/3691223#12" target="_blank" rel="noopener">原本 コマ12 →</a></div><div class="index-lines"><div class="field-line role-line">知事</div><div class="field-line name-line">森川俊方</div></div></div><div class="person-card" id="fuken_3691223-0002" data-frame="12"><div class="record-id"><span>ID: <a class="id-link" href="#fuken_3691223-0002" title="この人物へのリンク">fuken_3691223-0002</a></span><a class="source" href="https://www.digital.archives.go.jp/img/3691223#12" target="_blank" rel="noopener">原本 コマ12 →</a></div><div class="index-lines"><div class="field-line role-line">大参事</div><div class="field-line name-line">氏家広精</div></div></div><div class="person-card" id="fuken_3691223-0003" data-frame="12"><div class="record-id"><span>ID: <a class="id-link" href="#fuken_3691223-0003" title="この人物へのリンク">fuken_3691223-0003</a></span><a class="source" href="https://www.digital.archives.go.jp/img/3691223#12" target="_blank" rel="noopener">原本 コマ12 →</a></div><div class="index-lines"><div class="field-line role-line">権大参事</div><div class="field-line name-line">市原正義</div></div><div class="xref"><span class="xref-caption">同一人物（名寄せ）:</span><ul class="xref-list"><li><a href="3691601.html#fuken_3691601-0070" class="xref-link">印旛県歴史（明治4‐6年）：fuken_3691601-0070</a></li><li><a href="3691601.html#fuken_3691601-0082" class="xref-link">印旛県歴史（明治4‐6年）：fuken_3691601-0082</a></li><li><a href="3691601.html#fuken_3691601-0112" class="xref-link">印旛県歴史（明治4‐6年）：fuken_3691601-0112</a></li></ul></div></div><div class="person-card" id="fuken_3691223-0004" data-frame="12"><div class="record-id"><span>ID: <a class="id-link" href="#fuken_3691223-0004" title="この人物へのリンク">fuken_3691223-0004</a></span><a class="source" href="https://www.digital.archives.go.jp/img/3691223#12" target="_blank" rel="noopener">原本 コマ12 →</a></div><div class="index-lines"><div class="field-line role-line">仝</div><div class="field-line name-line">大橋喜直</div></div><div class="xref"><span class="xref-caption">同一人物（名寄せ）:</span><ul class="xref-list"><li><a href="3691601.html#fuken_3691601-0117" class="xref-link">印旛県歴史（明治4‐6年）：fuken_3691601-0117</a></li></ul></div></div><div class="person-card" id="fuken_3691223-0005" data-frame="12"><div class="record-id"><span>ID: <a class="id-link" href="#fuken_3691223-0005" title="この人物へのリンク">fuken_3691223-0005</a></span><a class="source" href="https://www.digital.archives.go.jp/img/3691223#12" target="_blank" rel="noopener">原本 コマ12 →</a></div><div class="index-lines"><div class="field-line role-line">少参事</div><div class="field-line name-line">桑名常之</div></div></div><div class="person-card" id="fuken_3691223-0006" data-frame="12"><div class="record-id"><span>ID: <a class="id-link" href="#fuken_3691223-0006" title="この人物へのリンク">fuken_3691223-0006</a></span><a class="source" href="https://www.digital.archives.go.jp/img/3691223#12" target="_blank" rel="noopener">原本 コマ12 →</a></div><div class="index-lines"><div class="field-line role-line">仝</div><div class="field-line name-line">青木敷礼</div></div></div></section>
   </div>
 
   <footer class="mt-16 pt-6 border-t border-gray-200 text-sm text-gray-500">
@@ -69,9 +72,23 @@ function toggleStatMore(btn) {
 <script>window.VIEWER = {"images": ["https://www.digital.archives.go.jp/api/content/item/da12/C101623281500/iiif/M2007041211303250350_0140.jp2", "https://www.digital.archives.go.jp/api/content/item/da12/C101623281600/iiif/M2007041211303250350_0141.jp2", "https://www.digital.archives.go.jp/api/content/item/da12/C101623281700/iiif/M2007041211303250350_0142.jp2", "https://www.digital.archives.go.jp/api/content/item/da12/C101623281800/iiif/M2007041211303250350_0143.jp2", "https://www.digital.archives.go.jp/api/content/item/da12/C101623281900/iiif/M2007041211303250350_0144.jp2", "https://www.digital.archives.go.jp/api/content/item/da12/C101623282000/iiif/M2007041211303250350_0145.jp2", "https://www.digital.archives.go.jp/api/content/item/da12/C101623282100/iiif/M2007041211303250350_0146.jp2", "https://www.digital.archives.go.jp/api/content/item/da12/C101623282200/iiif/M2007041211303250350_0147.jp2", "https://www.digital.archives.go.jp/api/content/item/da12/C101623282300/iiif/M2007041211303250350_0148.jp2", "https://www.digital.archives.go.jp/api/content/item/da12/C101623282400/iiif/M2007041211303250350_0149.jp2", "https://www.digital.archives.go.jp/api/content/item/da12/C101623282500/iiif/M2007041211303250350_0150.jp2", "https://www.digital.archives.go.jp/api/content/item/da12/C101623282600/iiif/M2007041211303250350_0151.jp2"], "page": "https://www.digital.archives.go.jp/img/3691223#{frame}", "site": "公文書館"};</script>
 <script src="../viewer.js?v=23ae2245" defer></script>
 <script src="../search.js?v=7ad61df5" defer></script>
+<script src="../jitai.js?v=711726d2" defer></script>
+<script src="../totop.js?v=f449b380" defer></script>
 <script>
-// 全文検索の結果から開かれたとき（?q=…）は、本文中の検索語を強調して該当箇所へ移る
-addEventListener('DOMContentLoaded', () => Search.highlightFromQuery({ base: '../persons/', root: '.doc-body' }));
+// 全文検索の結果から開かれたとき（?q=…）は、本文中の検索語を強調して該当箇所へ移る。
+// 強調した語があれば、上端の帯の右に「検索語を強調」を出す（押すと強調を消す・戻す。司法省日誌と同じ）。
+// 強調が済むまで「新字体で表示」の置き換えを待ってもらう（jitai.js の window.jitaiWait）
+addEventListener('DOMContentLoaded', () => (window.jitaiWait = Search.highlightFromQuery({ base: '../persons/', root: '.doc-body' })).then(() => {
+  var root = document.querySelector('.doc-body');
+  var btn = document.querySelector('.toolbar [data-action="highlight"]');
+  if (!root.querySelector('mark.search-hl')) return;
+  btn.hidden = false;
+  btn.addEventListener('click', function () {
+    var on = btn.getAttribute('aria-pressed') !== 'true';
+    btn.setAttribute('aria-pressed', String(on));
+    root.classList.toggle('no-hl', !on);
+  });
+}));
 
 // 人物検索の結果から開かれたとき（?q=…）は、上端のリンクを「← 検索結果に戻る」にする。
 // 検索結果ページから来た場合は、ページ内のリンクで移動して増えた履歴もまとめて遡って戻る

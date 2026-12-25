@@ -66,6 +66,9 @@
     </details>
   </form>
 
+  <!-- 検索結果の「新字体で表示」（jitai.js。資料ページと同じ）。検索している間だけ出す -->
+  <div class="toolbar" id="resultTools" role="toolbar" aria-label="表示の設定" hidden><button type="button" class="tool" data-action="normalize" data-root="#resultsArea" data-table="kanji.json?v=da78e22c" aria-pressed="false">新字体で表示</button></div>
+
   <div id="resultsArea" aria-live="polite"></div>
 
   <!-- 資料一覧（検索結果を出している間は隠す。law-platform 議事録の一覧・司法省日誌と同じ） -->
@@ -115,6 +118,7 @@ const searchBtn = document.getElementById('searchBtn');
 const fieldSearch = document.getElementById('fieldSearch');
 const resultsArea = document.getElementById('resultsArea');
 const browse = document.getElementById('browse');
+const resultTools = document.getElementById('resultTools');
 
 // 検索欄 → URL のキー、索引の欄の種類（person_index.py の FIELD_TYPES。null はフリーワード＝全欄）、表示名
 const SEARCH_FIELDS = [
@@ -186,6 +190,7 @@ async function doSearch(kind = -1, page = 1) {
   const my = ++searchToken;
   searchBtn.disabled = true;
   browse.hidden = true;
+  resultTools.hidden = false;
   resultsArea.innerHTML = '<div class="search-status"><span class="search-spinner"></span>検索中…</div>';
 
   try {
@@ -217,6 +222,7 @@ function clearSearch() {
   resultsArea.innerHTML = '';
   searchBtn.disabled = false;
   browse.hidden = false;
+  resultTools.hidden = true;
   history.replaceState(null, '', location.pathname + location.search);
 }
 
@@ -524,6 +530,8 @@ addEventListener('pagehide', () => {
   }
 })();
 </script>
+<script src="jitai.js?v=711726d2" defer></script>
+<script src="totop.js?v=f449b380" defer></script>
 
 </body>
 </html>

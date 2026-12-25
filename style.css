@@ -148,7 +148,9 @@ a.entry-source:hover { text-decoration: underline; }
 /* ── Nav bar (doc pages) ── */
 .nav-bar {
   display: flex;
-  gap: 16px;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
   margin-bottom: 24px;
   font-size: 0.875rem;
 }
@@ -159,6 +161,18 @@ a.entry-source:hover { text-decoration: underline; }
 }
 
 .nav-bar a:hover { text-decoration: underline; }
+
+/* 表示の切り替え（資料ページの帯の右と、検索結果の上。オンのときは青地に ✓。司法省日誌と同じ） */
+.toolbar { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; margin-left: auto; }
+.toolbar[hidden] { display: none; }
+#resultTools { margin-bottom: 8px; }
+.tool { font: inherit; font-size: .8125rem; padding: 4px 12px; color: #374151; background: #fff; border: 1px solid #e5e7eb;
+        border-radius: 6px; box-shadow: 0 1px 2px rgba(0, 0, 0, .05); cursor: pointer; }
+.tool:hover { background: #f3f4f6; }
+.tool[hidden] { display: none; }
+.tool[aria-pressed=true] { background: #eff6ff; border-color: #bfdbfe; color: #1d4ed8; }
+.tool[aria-pressed=true]::before { content: "✓ "; }
+.no-hl mark.search-hl { background: none; padding: 0; }
 
 /* ── 資料一覧（index.html の検索欄の下。検索結果を出している間は隠す） ── */
 #browse { margin-top: 40px; }
@@ -265,6 +279,8 @@ a.entry-source:hover { text-decoration: underline; }
   white-space: nowrap;
 }
 .record-id .source:hover { text-decoration: underline; }
+.id-link { color: var(--accent); text-decoration: none; }  /* 押すとその人物の URL（#ID）になる */
+.id-link:hover { text-decoration: underline; }
 /* 原本画像ビューアに表示中の人物（1カードに複数人が並ぶ typeG 形式では、枠を文字から少し離す） */
 .event-person.is-shown { box-shadow: none; outline: 1px solid var(--accent); outline-offset: 4px; border-radius: 4px; }
 
@@ -327,6 +343,7 @@ a.entry-source:hover { text-decoration: underline; }
 .xref-link:hover { text-decoration: underline; }
 /* リンク先の人物 */
 .person-card, .event-person { scroll-margin-top: 3.5rem; }  /* 上端に固定した帯（← 検索 等）に隠れないように */
+@media (max-width: 640px) { .person-card, .event-person { scroll-margin-top: 6rem; } }  /* 帯が2段になる幅 */
 .person-card:target, .event-person:target { outline: 3px solid #eda100; outline-offset: 2px; }
 
 .event-person + .event-person {
