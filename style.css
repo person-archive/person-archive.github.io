@@ -141,6 +141,10 @@ a.entry-source:hover { text-decoration: underline; }
   .event-desc   { padding-top: 0; }
 }
 
+/* ── サイト名（資料ページの一番上。司法省日誌の巻ページと同じ） ── */
+.site-title a { transition: color .15s; }
+.site-title a:hover { color: var(--accent); }
+
 /* ── Nav bar (doc pages) ── */
 .nav-bar {
   display: flex;
@@ -164,7 +168,7 @@ a.entry-source:hover { text-decoration: underline; }
 .doc-header { margin-bottom: 24px; }
 
 .doc-title {
-  font-size: 1.375rem;
+  font-size: 1.25rem;  /* 上のサイト名（1.5rem）より小さく */
   font-weight: 700;
   color: var(--ink);
   line-height: 1.4;
